@@ -51,6 +51,55 @@ At a simpler level, it can show how neurons send electrical signals to each othe
 It can also create larger, less detailed models to study overall patterns in a network of neurons.
 
 
+**MOOSE is Multiscale**
+
+MOOSE can calculate both chemical and electrical activities in the brain at the same time. For example:
+
+    It can simulate how neurons send electrical signals.
+    It can also simulate how chemicals move and react inside or between neurons.
+
+This makes MOOSE great for creating models that are realistic and detailed, just like the actual brain.
 
 
+**MOOSE is Object-Oriented**
 
+MOOSE organizes its work using "classes", which are like templates for different parts of the brain (e.g., neurons or molecules).
+Scientists can build brain models by creating these parts (called "instances") and connecting them, similar to assembling building blocks.
+
+**Special Helpers (Solvers):**
+
+MOOSE has solvers that quickly handle tough calculations, including:
+
+    Stochastic chemistry: Simulates random chemical reactions.
+    Deterministic chemistry: Simulates predictable chemical reactions.
+    Diffusion: Simulates how chemicals spread.
+    Multicompartment models: Simulates how neurons are divided into different compartments.
+
+**MOOSE is More Than a Calculator**
+
+    MOOSE is a complete simulation environment, not just a math tool.
+
+    It provides tools to:
+        Work with data.
+        Solve problems.
+        Create visual displays.
+
+    You can write scripts for MOOSE in Python to make it easier to use.
+
+    MOOSE supports graphical tools like:
+        Matplotlib
+        PyQt
+        OpenGL
+
+These tools help show results as charts or 3D images.
+
+**MOOSE Supports Many Formats**
+
+MOOSE can read and write data in many formats commonly used in brain research, including:
+
+    SBML
+    NeuroML
+    GENESIS
+    HDF5
+
+This makes it easy to share or reuse models with other scientists.
