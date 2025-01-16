@@ -55,8 +55,8 @@ It can also create larger, less detailed models to study overall patterns in a n
 
 MOOSE can calculate both chemical and electrical activities in the brain at the same time. For example:
 
-    It can simulate how neurons send electrical signals.
-    It can also simulate how chemicals move and react inside or between neurons.
+It can simulate how neurons send electrical signals.
+It can also simulate how chemicals move and react inside or between neurons.
 
 This makes MOOSE great for creating models that are realistic and detailed, just like the actual brain.
 
