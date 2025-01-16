@@ -7,9 +7,11 @@ MOOSE is a computer program used by scientists to study how the brain and its pa
 Here’s how MOOSE works, explained in simple steps:
 
 **Many Sizes, One System**
+
 MOOSE can handle tiny LEGO pieces (like tiny parts of cells) all the way up to big buildings (like big groups of brain cells). It can handle all of these parts together. 
 
 **It's Like Real Life, but in a Computer**
+
 MOOSE helps scientists study how the brain works in a computer. It can simulate how parts of the brain act and react. It can simulate both the electrical signals that pass between neurons, and the chemical reactions. 
 
 **Building Blocks**
