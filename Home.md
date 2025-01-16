@@ -1,6 +1,6 @@
-# ### Welcome to the moose-development wiki!
+# Welcome to the moose-development wiki!
 
-### ## **What is MOOSE? Let's Make it Simple!**
+## **What is MOOSE? Let's Make it Simple!**
 
 MOOSE is a computer program used by scientists to study how the brain and its parts work. It helps simulate, or "recreate," what happens in the brain using a computer.
 
