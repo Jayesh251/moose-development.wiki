@@ -25,3 +25,32 @@ MOOSE is also really good at math. It has special tools that do all the hard cal
 **More than Just Math**
 
 MOOSE isn't just about math; it can also show the results as pictures and graphs. It can also use many different ways to work with models and data.
+
+
+**Studying Small Parts of Cells:**
+
+MOOSE can focus on tiny parts inside a brain cell, like molecules and their chemical reactions. For example, it can help us see how certain chemicals inside the cell help it perform its job.
+
+**Understanding Single Brain Cells (Neurons):**
+
+A neuron is like a tiny messenger in the brain. It sends and receives signals to keep the brain working. MOOSE can create a computer version of a single neuron to study how it works in detail, like how it processes signals or reacts to chemicals.
+
+**Looking at Groups of Neurons:**
+
+Neurons don't work alone—they connect to form circuits or networks. MOOSE can simulate how a group of neurons communicates and works together to process information, like when you think or remember something.
+
+**Examining Large Brain Networks:** 
+
+MOOSE can also simulate big networks of neurons, like how different parts of the brain interact when you're solving a problem, moving your hand, or feeling emotions.
+
+**Flexible Levels of Detail:**
+
+Scientists can choose how detailed the simulation should be. For example:
+At a very detailed level, MOOSE can show how individual molecules inside a neuron behave.
+At a simpler level, it can show how neurons send electrical signals to each other.
+It can also create larger, less detailed models to study overall patterns in a network of neurons.
+
+
+
+
+
